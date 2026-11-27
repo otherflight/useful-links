@@ -11,4 +11,3 @@ A collection of handy resource and tools links.
 - Windhawk:https://ramensoftware.com/windhawk
 - Ventoy：https://www.ventoy.net/
 - Rufus:https://rufus.ie/
-我这里先推荐一个软件在Releases里面
